@@ -1,60 +1,67 @@
 # Bug Snippets - Code Descriptions
 
-This document describes the intended behavior and error types of the five buggy code snippets in bugs.py.
+This document describes the intended behavior and issue types of the five buggy code snippets in the bug_snippets directory.
 
-## Bug 1 - Syntax Error
+## Bug 1 - bug1.py
 
-File: bugs.py
+Intended Behavior:
+Ask the user to enter their age and determine whether they are eligible to vote. A person aged 18 or older should be eligible.
 
-Intended Behavior: Check whether a person is eligible to vote based on their age. A person aged 18 or older should be eligible.
+Issue Type:
+Syntax Error.
 
-Issue Type: Syntax Error.
+Notes:
+The if statement is missing a colon, which prevents the Python program from executing.
 
-Notes: The if statement is missing a colon, preventing the code from executing.
+## Bug 2 - bug2.js
 
-## Bug 2 - Logical Error
+Intended Behavior:
+Calculate and display the average of all numbers in an array.
 
-File: bugs.py
+Issue Type:
+Logical Error.
 
-Intended Behavior: Calculate the average of all numbers in a list and return the correct result.
+Notes:
+The program divides the total by 2 instead of dividing it by the number of elements in the array, producing an incorrect average.
 
-Issue Type: Logical Error.
+## Bug 3 - bug3.py
 
-Notes: The program divides the total by 2 instead of dividing it by the number of elements in the list.
+Intended Behavior:
+Retrieve and display an item from a list using its index.
 
-## Bug 3 - Runtime Exception
+Issue Type:
+Runtime Exception.
 
-File: bugs.py
+Notes:
+The program attempts to access an index that does not exist in the list, causing an IndexError.
 
-Intended Behavior: Retrieve and return an item from a list using its index.
+## Bug 4 - bug4.js
 
-Issue Type: Runtime Exception.
+Intended Behavior:
+Iterate through an array and display all its elements.
 
-Notes: The program attempts to access an index that does not exist in the list, causing an IndexError.
+Issue Type:
+Off-by-One Error.
 
-## Bug 4 - Off-by-One Error
+Notes:
+The loop condition uses <= instead of <, causing an extra iteration and printing undefined.
 
-File: bugs.py
+## Bug 5 - bug5.c
 
-Intended Behavior: Iterate through a list and print all its elements without accessing invalid indexes.
+Intended Behavior:
+Calculate and display the average of an array of numbers, including decimal values when necessary.
 
-Issue Type: Off-by-One Error.
+Issue Type:
+Data Type Misuse.
 
-Notes: The loop runs one iteration too many because of an incorrect range boundary, causing an IndexError.
-
-## Bug 5 - Data Type Misuse
-
-File: bugs.py
-
-Intended Behavior: Calculate and return the precise average of a list of numbers, including decimal values when necessary.
-
-Issue Type: Data Type Misuse.
-
-Notes: The program uses floor division (//) instead of regular division (/), removing the decimal portion of the result.
+Notes:
+The program uses integer division, which removes the decimal portion of the average.
 
 ## Summary
 
-This project contains five intentionally buggy code snippets demonstrating different categories of programming errors:
+This project contains five intentionally buggy code snippets written in Python, JavaScript, and C.
+
+The snippets demonstrate five categories of common programming errors:
 
 - Syntax errors
 - Logical errors
@@ -62,4 +69,7 @@ This project contains five intentionally buggy code snippets demonstrating diffe
 - Off-by-one errors
 - Data type misuse
 
-The purpose of this project is to practice identifying, understanding, and debugging common programming mistakes.
+Purpose:
+The objective is to practice identifying, understanding, and debugging common programming mistakes.
+
+All snippets intentionally contain errors and should remain unchanged until the debugging exercise begins.
