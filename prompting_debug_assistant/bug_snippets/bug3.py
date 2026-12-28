@@ -1,13 +1,16 @@
-public class bug3 {
-    static boolean isHello(String text) {
-        return text.equals("hello");
-    }
+def get_item(items, index):
+    selected_item = items[index]
+    return selected_item
 
-    public static void main(String[] args) {
-        String first = "hello";
-        String second = null;
 
-        System.out.println(isHello(first));
-        System.out.println(isHello(second));
-        System.out.println("Done");
-    }
+def main():
+    fruits = ["Apple", "Banana", "Orange"]
+    index = 5
+
+    result = get_item(fruits, index)
+
+    print("Selected item:", result)
+
+
+if __name__ == "__main__":
+    main()

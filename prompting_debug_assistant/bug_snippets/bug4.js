@@ -1,17 +1,15 @@
-def greet(name)
-    message = "Hello, " + name
-    print(message)
+function displayNumbers(numbers) {
+    console.log("List of numbers:");
 
+    for (let i = 0; i <= numbers.length; i++) {
+        console.log(numbers[i]);
+    }
+}
 
-def main():
-    user_name = "Ali"
-    greet(user_name)
+function main() {
+    const numbers = [1, 2, 3, 4, 5];
 
+    displayNumbers(numbers);
+}
 
-def extra_function():
-    test_name = "Test"
-    greet(test_name)
-
-
-if __name__ == "__main__":
-    main()
+main();
